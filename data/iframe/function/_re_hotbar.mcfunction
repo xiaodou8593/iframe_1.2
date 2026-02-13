@@ -13,5 +13,6 @@ item replace entity @s container.7 with air
 item replace entity @s container.8 with air
 
 function iframe:player_space/_get
+data modify storage iframe:io inv set value []
 data modify storage iframe:io inv set from storage iframe:io player.cache_hotbar
 execute if data storage iframe:io inv[0] run function iframe:inv_loop
