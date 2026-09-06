@@ -37,4 +37,8 @@ function iframe:box/init
 # 初始化视线
 function iframe:ray/init
 
+# 初始化记录
+function iframe:_version
+scoreboard players operation iframe_init_version int = version_iframe int
+
 schedule function iframe:tick 1t replace
