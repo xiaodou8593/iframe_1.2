@@ -1,4 +1,4 @@
-#iframe:_inv
+#iframe:_save_ender
 # 保存当前末影箱
 # 以玩家为执行者
 
