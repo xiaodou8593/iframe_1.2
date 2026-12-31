@@ -4,4 +4,4 @@
 # 输出<res,int>
 
 function iframe:player_space/_get
-execute store result score res int if data storage iframe:io player.gui_stack[-1]
+execute store result score res int unless data storage iframe:io player.gui_stack[-1]
